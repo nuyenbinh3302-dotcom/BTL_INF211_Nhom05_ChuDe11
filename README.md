@@ -53,10 +53,10 @@ Thời gian	Công việc	Kết quả
 Lưu ý: Điều chỉnh phân công theo số lượng thành viên thực tế của nhóm.
 
 6. Kiến thức OOP và Design Pattern áp dụng
-- Đóng gói (Encapsulation): Quản lý dữ liệu thông qua các thuộc tính và phương thức.
-- Kế thừa (Inheritance): Xây dựng các loại phòng học và lớp học phần từ class cha.
-- Đa hình (Polymorphism): Sử dụng hàm ảo sucChua() và phuHopVoi().
-- Nạp chồng toán tử (Operator Overloading): Xây dựng operator== và operator< cho TietHoc.
+- Đóng gói: Quản lý dữ liệu thông qua các thuộc tính và phương thức.
+- Kế thừa: Xây dựng các loại phòng học và lớp học phần từ class cha.
+- Đa hình: Sử dụng hàm ảo sucChua() và phuHopVoi().
+- Nạp chồng toán tử: Xây dựng operator== và operator< cho TietHoc.
 - Template Method Pattern: Áp dụng trong LopHocPhan::kiemTraXep().
 - Strategy Pattern: Áp dụng trong XepLich với hai chiến lược xếp lịch.
 
